@@ -1,6 +1,6 @@
 {% set provider = "LogicMonitor" %}
 {% set goname = "github.com/terraform-providers/terraform-provider-"+provider.lower() %}
-{% set version = "2.1.8" %}
+{% set version = "2.1.9" %}
 
 {% set name = goname.split('/')[-1] %}
 
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://{{ goname }}/archive/v{{ version }}.tar.gz
-  sha256: "2ac0cc5641637114446ff95b86ace78324e6c03a0eb427df842bde92b6281146"
+  sha256: "91201f88f684a948c6531a759e3fbfb08bae18d24427cb51d5caf2e1ac6abaec"
 
 
 build:
